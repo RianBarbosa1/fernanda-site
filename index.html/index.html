@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rian ❤️ Fernanda</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#fff0f3;
+    color:#333;
+    overflow-x:hidden;
+}
+
+section{
+    min-height:100vh;
+    padding:60px 20px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero{
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url('capa.jpeg');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero h1{
+    font-family:'Great Vibes',cursive;
+    font-size:5rem;
+}
+
+.hero p{
+    font-size:1.3rem;
+    max-width:700px;
+    margin-top:15px;
+}
+
+.btn{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    cursor:pointer;
+    background:#ff4d6d;
+    color:white;
+    font-size:1rem;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    max-width:900px;
+    width:90%;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+h2{
+    color:#ff4d6d;
+    margin-bottom:20px;
+}
+
+.timeline{
+    text-align:left;
+    line-height:2.5;
+    font-size:1.1rem;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    width:100%;
+}
+
+.gallery img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.motivo{
+    margin-top:20px;
+    font-size:1.2rem;
+    color:#ff4d6d;
+    font-weight:bold;
+    min-height:40px;
+}
+
+.carta{
+    line-height:2;
+    text-align:left;
+    max-width:700px;
+    margin:auto;
+}
+
+.final{
+    background:linear-gradient(135deg,#ff4d6d,#ff8fa3);
+    color:white;
+    position:relative;
+    overflow:hidden;
+}
+
+.final h2{
+    color:white;
+    font-size:3rem;
+}
+
+.hearts{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    pointer-events:none;
+    z-index:999;
+}
+
+.heart{
+    position:absolute;
+    top:-50px;
+    animation:fall linear infinite;
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(-50px) rotate(0deg);
+    }
+    to{
+        transform:translateY(110vh) rotate(360deg);
+    }
+}
+
+.music{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    z-index:1000;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="music">
+<audio controls loop>
+<source src="musica.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<section class="hero">
+
+<h1>Rian ❤️ Fernanda</h1>
+
+<p>
+Feliz Dia dos Namorados, meu amor.
+<br><br>
+Há 11 meses e 8 dias você tornou minha vida mais feliz.
+</p>
+
+<a href="#historia" class="btn">
+✨ Entrar na Nossa História ✨
+</a>
+
+</section>
+
+<section id="historia">
+
+<div class="card">
+
+<h2>💖 Nossa História</h2>
+
+<p style="line-height:2;">
+Entre tantas pessoas no mundo, tive a sorte de encontrar você.
+
+Pouco a pouco nossas conversas viraram rotina,
+a rotina virou carinho e o carinho virou amor.
+
+Hoje tenho certeza de que cada momento ao seu lado vale a pena.
+
+Obrigado por fazer parte da minha vida. ❤️
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>📅 Nossa Linha do Tempo</h2>
+
+<div class="timeline">
+
+❤️ Tudo começou no dia 16 de fevereiro de 2026, quando nos vimos pela primeira vez.<br>
+
+📱 Tivemos nossas primeiras conversas que nunca vou esquecer.<br>
+
+❤️ Dia 03 de julho aconteceu o pedido. <br>   
+
+📸 As primeiras fotos juntos.<br>
+
+🥰 Os momentos especiais que compartilhamos.<br>
+
+🎂 As datas comemoradas lado a lado.<br>
+
+❤️ Hoje: 11 meses e 8 dias juntos.
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>📸 Nossos Momentos</h2>
+
+<div class="gallery">
+
+<img src="foto1.jpeg">
+<img src="foto2.jpeg">
+<img src="foto3.jpeg">
+<img src="foto4.jpeg">
+<img src="foto5.jpeg">
+<img src="foto6.jpeg">
+
+</div>
+
+<p style="margin-top:20px;">
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>❤️ 10 Motivos Pelos Quais Eu Te Amo</h2>
+
+<button class="btn" onclick="proximoMotivo()">
+Mostrar Motivo ❤️
+</button>
+
+<div class="motivo" id="motivo"></div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>💌 Carta Para Você</h2>
+
+<div class="carta">
+
+Fernanda,
+
+<br><br>
+
+Hoje não é apenas Dia dos Namorados.
+
+É mais uma oportunidade de agradecer por tudo o que você representa para mim.
+
+<br><br>
+
+Obrigado pelos sorrisos, pelas conversas, pelos abraços e por cada momento ao seu lado.
+
+<br><br>
+
+Nesses 11 meses e 8 dias construímos lembranças que vou guardar para sempre.
+
+<br><br>
+
+Você faz meus dias melhores e meu coração mais feliz.
+
+<br><br>
+
+Eu te amo muito e espero viver muitos outros momentos incríveis ao seu lado.
+
+<br><br>
+
+Com amor,
+
+<br><br>
+
+❤️ Rian ❤️
+
+</div>
+
+</div>
+
+</section>
+
+<section class="final">
+
+<h2>❤️ Eu Te Amo ❤️</h2>
+
+<br>
+
+<p style="font-size:1.4rem; max-width:700px;">
+
+Obrigado por esses 11 meses e 8 dias.
+
+Você é uma das melhores coisas que já aconteceram na minha vida.
+
+Que essa seja apenas uma pequena parte da nossa história.
+
+❤️
+
+</p>
+
+<br><br>
+
+<h3>Rian ❤️ Fernanda</h3>
+
+</section>
+
+<script>
+
+const motivos = [
+"Porque você me faz sorrir.",
+"Porque seu abraço é meu lugar favorito.",
+"Porque você me entende.",
+"Porque você me apoia.",
+"Porque você me faz sentir amado.",
+"Porque sua companhia melhora qualquer dia.",
+"Porque adoro conversar com você.",
+"Porque você é única.",
+"Porque você torna minha vida melhor.",
+"Porque eu amo tudo em você. ❤️"
+];
+
+let indice = 0;
+
+function proximoMotivo(){
+
+if(indice < motivos.length){
+document.getElementById("motivo").innerHTML = motivos[indice];
+indice++;
+}else{
+document.getElementById("motivo").innerHTML =
+"❤️ Esses são apenas alguns dos infinitos motivos ❤️";
+}
+
+}
+
+const hearts = document.getElementById("hearts");
+
+for(let i=0;i<60;i++){
+
+const heart = document.createElement("div");
+
+heart.className = "heart";
+heart.innerHTML = "❤️";
+
+heart.style.left = Math.random()*100 + "vw";
+heart.style.fontSize = (15 + Math.random()*20) + "px";
+heart.style.animationDuration = (6 + Math.random()*8) + "s";
+heart.style.animationDelay = Math.random()*10 + "s";
+
+hearts.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>
